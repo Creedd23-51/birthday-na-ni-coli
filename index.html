@@ -6,7 +6,7 @@
     <title>Merry Christmas &amp; Happy Birthday, Coli</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Great+Vibes&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,500;1,500;1,600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
     <style>
         *, *::before, *::after {
             box-sizing: border-box;
@@ -16,24 +16,24 @@
         }
 
         :root {
-            --sky-1: #08142b;
-            --sky-2: #12284d;
-            --sky-3: #1f3f72;
-            --sky-ground: #c7e4f9;
+            --sky-1: #071226;
+            --sky-2: #102547;
+            --sky-3: #1c3b6b;
+            --sky-ground: #0c1f3d;
             --text-main: #f0f9ff;
-            --text-sub: rgba(219, 234, 254, 0.9);
-            --text-muted: rgba(186, 230, 253, 0.78);
-            --glass-bg: rgba(9, 23, 48, 0.62);
-            --glass-strong: rgba(8, 20, 42, 0.9);
-            --glass-border: rgba(186, 230, 253, 0.28);
-            --glass-shadow: 0 14px 40px rgba(2, 10, 28, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.12);
-            --btn-bg: rgba(147, 197, 253, 0.14);
-            --btn-hover: rgba(147, 197, 253, 0.28);
+            --text-sub: rgba(224, 242, 254, 0.94);
+            --text-muted: rgba(186, 230, 253, 0.84);
+            --glass-bg: rgba(9, 23, 48, 0.78);
+            --glass-strong: rgba(8, 20, 42, 0.94);
+            --glass-border: rgba(186, 230, 253, 0.34);
+            --glass-shadow: 0 14px 36px rgba(2, 10, 28, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+            --btn-bg: rgba(147, 197, 253, 0.16);
+            --btn-hover: rgba(147, 197, 253, 0.30);
             --btn-play: linear-gradient(135deg, #0ea5e9, #2563eb);
-            --btn-play-glow: 0 6px 20px rgba(14, 165, 233, 0.42);
-            --progress-track: rgba(186, 230, 253, 0.22);
-            --progress-fill: linear-gradient(90deg, #38bdf8, #bae6fd);
-            --title-shadow: 0 0 24px rgba(125, 211, 252, 0.52), 0 2px 10px rgba(4, 12, 28, 0.6);
+            --btn-play-glow: 0 4px 16px rgba(14, 165, 233, 0.48);
+            --progress-track: rgba(186, 230, 253, 0.26);
+            --progress-accent: #38bdf8;
+            --title-shadow: 0 0 22px rgba(125, 211, 252, 0.52), 0 2px 10px rgba(4, 12, 28, 0.65);
             --safe-top: env(safe-area-inset-top, 0px);
             --safe-bot: env(safe-area-inset-bottom, 0px);
             --safe-left: env(safe-area-inset-left, 0px);
@@ -41,32 +41,33 @@
         }
 
         body.theme-sky {
-            --sky-1: #e0f2fe;
+            --sky-1: #dff2ff;
             --sky-2: #bae6fd;
-            --sky-3: #eff6ff;
+            --sky-3: #e8f5ff;
             --sky-ground: #ffffff;
             --text-main: #0c4a6e;
-            --text-sub: rgba(3, 105, 161, 0.88);
-            --text-muted: rgba(2, 132, 199, 0.78);
-            --glass-bg: rgba(255, 255, 255, 0.72);
-            --glass-strong: rgba(248, 252, 255, 0.94);
-            --glass-border: rgba(56, 189, 248, 0.36);
-            --glass-shadow: 0 12px 34px rgba(14, 116, 144, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.95);
-            --btn-bg: rgba(14, 165, 233, 0.12);
+            --text-sub: rgba(3, 105, 161, 0.92);
+            --text-muted: rgba(2, 132, 199, 0.86);
+            --glass-bg: rgba(255, 255, 255, 0.88);
+            --glass-strong: rgba(248, 252, 255, 0.96);
+            --glass-border: rgba(56, 189, 248, 0.42);
+            --glass-shadow: 0 12px 30px rgba(14, 116, 144, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+            --btn-bg: rgba(14, 165, 233, 0.13);
             --btn-hover: rgba(14, 165, 233, 0.24);
             --btn-play: linear-gradient(135deg, #0284c7, #2563eb);
-            --btn-play-glow: 0 6px 18px rgba(2, 132, 199, 0.32);
-            --progress-track: rgba(2, 132, 199, 0.18);
-            --progress-fill: linear-gradient(90deg, #0284c7, #38bdf8);
-            --title-shadow: 0 2px 14px rgba(255, 255, 255, 0.9);
+            --btn-play-glow: 0 4px 14px rgba(2, 132, 199, 0.34);
+            --progress-track: rgba(2, 132, 199, 0.22);
+            --progress-accent: #0284c7;
+            --title-shadow: 0 2px 14px rgba(255, 255, 255, 0.92);
         }
 
         html, body {
             width: 100%;
+            height: 100vh;
+            height: 100svh;
             height: 100dvh;
-            min-height: 100dvh;
             overflow: hidden;
-            background: linear-gradient(180deg, var(--sky-1) 0%, var(--sky-2) 52%, var(--sky-3) 86%, var(--sky-ground) 100%);
+            background: linear-gradient(180deg, var(--sky-1) 0%, var(--sky-2) 50%, var(--sky-3) 82%, var(--sky-ground) 100%);
             color: var(--text-main);
             font-family: "Quicksand", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             user-select: none;
@@ -90,21 +91,39 @@
             animation: twinkleBokeh 4.4s ease-in-out infinite alternate;
         }
         body.theme-sky .bokeh-dot {
-            opacity: 0.32;
+            opacity: 0.34;
         }
         @keyframes twinkleBokeh {
             0% { opacity: 0.28; transform: scale(0.92); }
             100% { opacity: 0.84; transform: scale(1.1); }
         }
 
+        /* Full-Bleed Edge-to-Edge Snowdrift Ground Layer (Zero Clipping) */
+        .snow-ground {
+            position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 100vw;
+            height: clamp(160px, 24vh, 230px);
+            pointer-events: none;
+            z-index: 2;
+            overflow: hidden;
+        }
+        .snow-ground svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
         /* Top-Right Theme Toggle Button */
         .theme-toggle {
             position: fixed;
-            top: calc(12px + var(--safe-top));
-            right: calc(12px + var(--safe-right));
-            z-index: 30;
-            width: 40px;
-            height: 40px;
+            top: calc(10px + var(--safe-top));
+            right: calc(10px + var(--safe-right));
+            z-index: 40;
+            width: 38px;
+            height: 38px;
             border-radius: 50%;
             border: 1px solid var(--glass-border);
             background: var(--glass-bg);
@@ -112,7 +131,7 @@
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             color: var(--text-main);
-            font-size: 1.08rem;
+            font-size: 1.02rem;
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -127,68 +146,145 @@
             transform: scale(0.93);
         }
 
-        /* Full-Viewport Shell */
+        /* Full-Viewport App Shell */
         .app-shell {
             position: relative;
             width: 100%;
+            height: 100vh;
+            height: 100svh;
             height: 100dvh;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: space-between;
             overflow: hidden;
-            z-index: 2;
+            z-index: 5;
         }
 
-        /* Centered Romantic Header */
+        /* Tight Centered Romantic Header (NO dates, NO subtitle) */
         .site-header {
-            flex-shrink: 0;
+            flex: 0 0 auto;
             width: 100%;
-            padding: calc(14px + var(--safe-top)) calc(56px + var(--safe-right)) 2px calc(56px + var(--safe-left));
+            padding: calc(10px + var(--safe-top)) calc(52px + var(--safe-right)) 2px calc(52px + var(--safe-left));
             text-align: center;
-            z-index: 10;
+            z-index: 12;
             pointer-events: none;
+            overflow: visible;
+            animation: headerFadeIn 0.85s ease-out both;
+        }
+        @keyframes headerFadeIn {
+            from { opacity: 0; transform: translateY(-6px); }
+            to { opacity: 1; transform: translateY(0); }
         }
         .header-title {
-            font-family: "Great Vibes", "Alex Brush", "Brush Script MT", cursive;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.08em;
             font-weight: 400;
-            font-size: clamp(2.1rem, 6.8vw, 3.45rem);
-            line-height: 1.32;
-            letter-spacing: 0.025em;
-            color: var(--text-main);
-            text-shadow: var(--title-shadow);
-            padding: 0.08em 0;
+            margin: 0;
+            overflow: visible;
         }
-        .header-accent {
-            font-family: "Cormorant Garamond", Georgia, serif;
-            font-style: italic;
-            font-weight: 600;
-            font-size: 0.86em;
-            letter-spacing: 0.03em;
+        .header-line-1 {
+            display: inline-block;
+            font-family: "Pinyon Script", "Allura", "Snell Roundhand", cursive;
+            font-weight: 400;
+            font-size: clamp(2.65rem, 9.8vw, 4.5rem);
+            line-height: 1.18;
+            letter-spacing: 0.015em;
+            padding: 0.14em 0.18em;
+            overflow: visible;
+            background: linear-gradient(180deg, #ffffff 0%, #e0f2fe 58%, #93c5fd 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: #e0f2fe;
+            filter: drop-shadow(0 3px 8px rgba(4, 14, 36, 0.58)) drop-shadow(0 0 18px rgba(125, 211, 252, 0.36));
         }
-
-        /* Center Flexible Stage */
-        .stage {
-            flex: 1 1 auto;
-            width: 100%;
-            min-height: 0;
+        .header-divider {
             display: flex;
             align-items: center;
             justify-content: center;
+            gap: 10px;
+            width: min(72vw, 240px);
+            margin: -0.35rem 0 0.08rem;
+            opacity: 0.65;
+        }
+        .header-divider-line {
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(224, 242, 254, 0) 0%, rgba(186, 230, 253, 0.92) 100%);
+        }
+        .header-divider-line.right {
+            background: linear-gradient(90deg, rgba(186, 230, 253, 0.92) 0%, rgba(224, 242, 254, 0) 100%);
+        }
+        .header-line-2 {
+            display: inline-block;
+            font-family: "Playfair Display", Georgia, serif;
+            font-style: italic;
+            font-weight: 500;
+            font-size: clamp(1.22rem, 4.1vw, 1.9rem);
+            line-height: 1.24;
+            letter-spacing: 0.11em;
+            padding: 0 0.12em;
+            background: linear-gradient(180deg, #f8fafc 0%, #bae6fd 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: #bae6fd;
+            filter: drop-shadow(0 2px 6px rgba(4, 14, 36, 0.52));
+        }
+        body.theme-sky .header-line-1 {
+            background: linear-gradient(180deg, #0c4a6e 0%, #0369a1 56%, #2563eb 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: #0369a1;
+            filter: drop-shadow(0 2px 8px rgba(255, 255, 255, 0.85));
+        }
+        body.theme-sky .header-line-2 {
+            background: linear-gradient(180deg, #075985 0%, #0284c7 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: #0284c7;
+            filter: drop-shadow(0 2px 6px rgba(255, 255, 255, 0.82));
+        }
+        body.theme-sky .header-divider-line {
+            background: linear-gradient(90deg, rgba(2, 132, 199, 0) 0%, rgba(2, 132, 199, 0.68) 100%);
+        }
+        body.theme-sky .header-divider-line.right {
+            background: linear-gradient(90deg, rgba(2, 132, 199, 0.68) 0%, rgba(2, 132, 199, 0) 100%);
+        }
+        body.theme-sky .header-divider svg path {
+            fill: #0284c7;
+        }
+
+        /* Flexible Center Stage — mathematically bounded between header and dock */
+        .stage {
+            flex: 1 1 0%;
+            min-height: 0;
+            width: 100%;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
             padding: 0 4px;
+            overflow: hidden;
             position: relative;
-            z-index: 5;
+            z-index: 8;
         }
         #bouquet-stage {
             width: 100%;
             height: 100%;
-            max-width: 920px;
+            max-width: 820px;
+            max-height: 100%;
             display: block;
         }
 
         /* Subtle Micro-Animations (Bouquet stays strictly stationary) */
         .tag-sway {
-            transform-origin: 458px 632px;
+            transform-origin: 458px 610px;
             animation: tagMicroSway 4.8s ease-in-out infinite;
             cursor: pointer;
             outline: none;
@@ -203,7 +299,7 @@
         }
 
         .candle-flame {
-            transform-origin: 696px 693px;
+            transform-origin: 696px 665px;
             animation: flameFlicker 0.92s ease-in-out infinite alternate;
         }
         @keyframes flameFlicker {
@@ -220,7 +316,6 @@
             100% { opacity: 1; }
         }
 
-        /* Soft Breathing on Plush Pandas */
         .panda-breathe {
             transform-box: fill-box;
             transform-origin: 50% 100%;
@@ -242,91 +337,173 @@
             opacity: 1;
         }
 
-        /* Compact Frosted-Glass Bottom Dock */
+        /* Compact Frosted-Glass Bottom Music Dock (NEVER clipped) */
         .dock-wrap {
-            flex-shrink: 0;
+            flex: 0 0 auto;
             width: 100%;
-            padding: 4px calc(12px + var(--safe-right)) calc(12px + var(--safe-bot)) calc(12px + var(--safe-left));
+            padding: 6px calc(10px + var(--safe-right)) calc(14px + var(--safe-bot)) calc(10px + var(--safe-left));
             display: flex;
             flex-direction: column;
             align-items: center;
             gap: 6px;
-            z-index: 15;
+            z-index: 25;
         }
         .autoplay-hint {
-            font-size: 0.74rem;
+            font-size: 0.72rem;
             font-weight: 700;
             color: var(--text-main);
             background: var(--glass-bg);
             border: 1px solid var(--glass-border);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
-            padding: 5px 14px;
+            padding: 4px 13px;
             border-radius: 999px;
             box-shadow: var(--glass-shadow);
-            animation: hintPulse 2.1s ease-in-out infinite;
-            opacity: 0;
-            pointer-events: none;
-            transform: translateY(4px);
-            transition: opacity 0.3s ease, transform 0.3s ease;
+            animation: hintPulse 2.2s ease-in-out infinite;
+            display: none;
         }
         .autoplay-hint.show {
-            opacity: 1;
-            transform: translateY(0);
+            display: inline-block;
         }
         @keyframes hintPulse {
-            0%, 100% { opacity: 0.78; }
+            0%, 100% { opacity: 0.82; }
             50% { opacity: 1; }
         }
 
         .dock {
-            width: auto;
-            max-width: min(94vw, 380px);
+            width: 100%;
+            max-width: min(94vw, 372px);
             background: var(--glass-bg);
             border: 1px solid var(--glass-border);
             box-shadow: var(--glass-shadow);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-radius: 999px;
-            padding: 8px 10px;
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-radius: 22px;
+            padding: 9px 11px;
             display: flex;
-            align-items: center;
-            justify-content: center;
+            flex-direction: column;
+            gap: 7px;
         }
-        .dock-btn-row {
-            display: flex;
-            align-items: center;
-            gap: 8px;
+
+        /* Row 1: Clickable Christmas / Birthday Song Switcher */
+        .track-switcher {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px;
+            width: 100%;
         }
-        .dock-btn {
-            min-width: 84px;
-            min-height: 40px;
-            padding: 0 18px;
+        .track-pill {
+            min-height: 36px;
+            padding: 0 10px;
             border-radius: 999px;
             border: 1px solid var(--glass-border);
             background: var(--btn-bg);
             color: var(--text-main);
             font-family: inherit;
-            font-size: 0.86rem;
+            font-size: 0.8rem;
             font-weight: 700;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 6px;
+            gap: 5px;
             cursor: pointer;
             white-space: nowrap;
-            transition: transform 0.16s ease, background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+            transition: transform 0.14s ease, background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+        .track-pill:hover {
+            background: var(--btn-hover);
+        }
+        .track-pill:active {
+            transform: scale(0.96);
+        }
+        .track-pill.active {
+            background: var(--btn-play);
+            border-color: rgba(224, 242, 254, 0.92);
+            color: #ffffff;
+            box-shadow: var(--btn-play-glow);
+        }
+
+        /* Sleek Progress Seek Bar */
+        .seek-row {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            width: 100%;
+            padding: 0 2px;
+        }
+        .time-label {
+            font-size: 0.68rem;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+            color: var(--text-muted);
+            min-width: 30px;
+            text-align: center;
+        }
+        #seekBar {
+            -webkit-appearance: none;
+            appearance: none;
+            flex: 1;
+            height: 4px;
+            border-radius: 999px;
+            background: var(--progress-track);
+            outline: none;
+            cursor: pointer;
+        }
+        #seekBar::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 13px;
+            height: 13px;
+            border-radius: 50%;
+            background: #e0f2fe;
+            border: 2px solid #0284c7;
+            box-shadow: 0 1px 5px rgba(2, 10, 28, 0.45);
+            cursor: pointer;
+        }
+        #seekBar::-moz-range-thumb {
+            width: 13px;
+            height: 13px;
+            border-radius: 50%;
+            background: #e0f2fe;
+            border: 2px solid #0284c7;
+            box-shadow: 0 1px 5px rgba(2, 10, 28, 0.45);
+            cursor: pointer;
+        }
+
+        /* Row 2: Compact Play / Stop / Note Buttons */
+        .dock-btn-row {
+            display: grid;
+            grid-template-columns: 1.15fr 0.9fr 0.95fr;
+            gap: 6px;
+            width: 100%;
+        }
+        .dock-btn {
+            min-height: 37px;
+            padding: 0 10px;
+            border-radius: 999px;
+            border: 1px solid var(--glass-border);
+            background: var(--btn-bg);
+            color: var(--text-main);
+            font-family: inherit;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: transform 0.14s ease, background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
         }
         .dock-btn:hover {
             background: var(--btn-hover);
-            transform: translateY(-1px);
         }
         .dock-btn:active {
             transform: scale(0.95);
         }
-        .dock-btn.play-highlight {
+        .dock-btn.play-primary {
             background: var(--btn-play);
-            border-color: rgba(224, 242, 254, 0.88);
+            border-color: rgba(224, 242, 254, 0.9);
             color: #ffffff;
             box-shadow: var(--btn-play-glow);
         }
@@ -334,25 +511,25 @@
             background: var(--btn-play);
             border-color: rgba(224, 242, 254, 0.96);
             color: #ffffff;
-            box-shadow: 0 0 22px rgba(56, 189, 248, 0.72), 0 6px 20px rgba(14, 165, 233, 0.48);
+            box-shadow: 0 0 18px rgba(56, 189, 248, 0.72), 0 4px 14px rgba(14, 165, 233, 0.45);
         }
 
-        /* Full-Screen Snowfall Canvas Overlay */
+        /* Full-Screen Snowfall Canvas Overlay (Never blocks clicks) */
         #snow-canvas {
             position: fixed;
             inset: 0;
             width: 100vw;
             height: 100dvh;
             pointer-events: none;
-            z-index: 25;
+            z-index: 30;
         }
 
-        /* Personal Note Modal (Hidden by default) */
+        /* Personal Note Modal */
         .modal-backdrop {
             position: fixed;
             inset: 0;
             z-index: 60;
-            background: rgba(4, 12, 28, 0.62);
+            background: rgba(4, 12, 28, 0.64);
             backdrop-filter: blur(8px);
             -webkit-backdrop-filter: blur(8px);
             display: flex;
@@ -361,7 +538,7 @@
             padding: 18px;
             opacity: 0;
             pointer-events: none;
-            transition: opacity 0.28s ease;
+            transition: opacity 0.26s ease;
         }
         .modal-backdrop.open {
             opacity: 1;
@@ -370,30 +547,30 @@
         .modal-card {
             position: relative;
             width: 100%;
-            max-width: 440px;
+            max-width: 430px;
             max-height: 86dvh;
             overflow-y: auto;
             border-radius: 26px;
             background: var(--glass-strong);
             border: 1px solid var(--glass-border);
             box-shadow: 0 22px 58px rgba(2, 8, 22, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.14);
-            padding: 28px 24px 24px;
+            padding: 30px 24px 26px;
             text-align: center;
             transform: translateY(14px) scale(0.96);
-            transition: transform 0.28s ease;
+            transition: transform 0.26s ease;
         }
         .modal-backdrop.open .modal-card {
             transform: translateY(0) scale(1);
         }
         .modal-corner {
             position: absolute;
-            font-size: 1.05rem;
+            font-size: 0.95rem;
             opacity: 0.72;
             pointer-events: none;
         }
         .modal-corner.tl { top: 14px; left: 16px; }
-        .modal-corner.bl { bottom: 14px; left: 16px; }
-        .modal-corner.br { bottom: 14px; right: 16px; }
+        .modal-corner.bl { bottom: 13px; left: 16px; }
+        .modal-corner.br { bottom: 13px; right: 16px; }
         .modal-close {
             position: absolute;
             top: 12px;
@@ -418,48 +595,74 @@
         }
         .modal-heading {
             font-family: "Alex Brush", "Cormorant Garamond", Georgia, serif;
-            font-size: clamp(1.85rem, 6vw, 2.35rem);
+            font-size: clamp(1.85rem, 6vw, 2.3rem);
             font-weight: 400;
             line-height: 1.25;
             color: var(--text-main);
-            margin-bottom: 18px;
+            margin-bottom: 16px;
             text-shadow: var(--title-shadow);
         }
         .modal-text {
             font-family: "Cormorant Garamond", Georgia, serif;
-            font-size: clamp(1.12rem, 3.6vw, 1.24rem);
-            line-height: 1.65;
+            font-size: clamp(1.1rem, 3.6vw, 1.22rem);
+            line-height: 1.62;
             color: var(--text-sub);
-            margin-bottom: 14px;
+            margin-bottom: 13px;
             font-weight: 500;
             text-align: center;
         }
-        .modal-text:last-child {
+        .modal-text:last-of-type {
             margin-bottom: 0;
         }
 
         @media (max-width: 380px) {
             .site-header {
-                padding-left: 48px;
-                padding-right: 48px;
+                padding-left: 46px;
+                padding-right: 46px;
+            }
+            .dock {
+                padding: 8px 9px;
+                gap: 6px;
+            }
+            .track-pill {
+                font-size: 0.76rem;
+                min-height: 34px;
             }
             .dock-btn {
-                min-width: 74px;
-                min-height: 38px;
-                font-size: 0.8rem;
-                padding: 0 12px;
+                font-size: 0.76rem;
+                min-height: 35px;
             }
         }
     </style>
 </head>
 <body>
 
-    <!-- Hidden Audio Elements -->
+    <!-- Hidden Audio Elements (URL-encoded exact GitHub repo filenames) -->
     <audio id="christmasAudio" preload="auto" playsinline src="./christmas%20song.mp3"></audio>
     <audio id="birthdayAudio" preload="auto" playsinline src="./maligayang%20bati.mp3"></audio>
 
     <!-- Corner Fairy-Light Bokeh -->
     <div id="bokeh-layer" class="bokeh-layer" aria-hidden="true"></div>
+
+    <!-- Full-Bleed Edge-to-Edge Snowdrift Ground Layer -->
+    <div class="snow-ground" aria-hidden="true">
+        <svg viewBox="0 0 1440 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="bg-snow-back" x1="50%" y1="0%" x2="50%" y2="100%">
+                    <stop offset="0%" stop-color="#e0f2fe"/>
+                    <stop offset="55%" stop-color="#bae6fd"/>
+                    <stop offset="100%" stop-color="#7dd3fc"/>
+                </linearGradient>
+                <linearGradient id="bg-snow-front" x1="50%" y1="0%" x2="50%" y2="100%">
+                    <stop offset="0%" stop-color="#ffffff"/>
+                    <stop offset="58%" stop-color="#e6f4ff"/>
+                    <stop offset="100%" stop-color="#b8dff9"/>
+                </linearGradient>
+            </defs>
+            <path d="M 0 66 Q 360 12 720 44 Q 1080 12 1440 66 L 1440 220 L 0 220 Z" fill="url(#bg-snow-back)"/>
+            <path d="M 0 98 Q 380 42 740 76 Q 1100 44 1440 96 L 1440 220 L 0 220 Z" fill="url(#bg-snow-front)"/>
+        </svg>
+    </div>
 
     <!-- Unobtrusive Theme Toggle (Winter Night / Soft Sky) -->
     <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">☀️</button>
@@ -467,27 +670,27 @@
     <!-- Main Full-Viewport App -->
     <div class="app-shell">
         <header class="site-header">
-            <h1 class="header-title">Merry Christmas<br><span class="header-accent">Happy Birthday</span></h1>
+            <h1 class="header-title">
+                <span class="header-line-1">Merry Christmas</span>
+                <span class="header-divider" aria-hidden="true">
+                    <span class="header-divider-line"></span>
+                    <svg width="10" height="10" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 0 Q6 6 12 6 Q6 6 6 12 Q6 6 0 6 Q6 6 6 0 Z" fill="#e0f2fe"/>
+                    </svg>
+                    <span class="header-divider-line right"></span>
+                </span>
+                <span class="header-line-2">Happy Birthday</span>
+            </h1>
         </header>
 
         <main class="stage">
-            <svg id="bouquet-stage" viewBox="0 0 900 920" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stationary blue Oriental lily bouquet with three cute panda bears in falling snow for Coli">
+            <svg id="bouquet-stage" viewBox="0 0 900 845" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stationary blue Oriental lily bouquet with three cute panda bears in falling snow for Coli">
                 <defs>
-                    <radialGradient id="bouquet-halo" cx="50%" cy="42%" r="45%">
+                    <radialGradient id="bouquet-halo" cx="50%" cy="40%" r="45%">
                         <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.34"/>
                         <stop offset="48%" stop-color="#38bdf8" stop-opacity="0.14"/>
                         <stop offset="100%" stop-color="#12284d" stop-opacity="0"/>
                     </radialGradient>
-                    <linearGradient id="snow-back-grad" x1="50%" y1="0%" x2="50%" y2="100%">
-                        <stop offset="0%" stop-color="#e0f2fe"/>
-                        <stop offset="65%" stop-color="#bae6fd"/>
-                        <stop offset="100%" stop-color="#7dd3fc"/>
-                    </linearGradient>
-                    <linearGradient id="snow-front-grad" x1="50%" y1="0%" x2="50%" y2="100%">
-                        <stop offset="0%" stop-color="#ffffff"/>
-                        <stop offset="55%" stop-color="#e6f4ff"/>
-                        <stop offset="100%" stop-color="#b8dff9"/>
-                    </linearGradient>
                     <linearGradient id="petal-front-grad" x1="0%" y1="100%" x2="0%" y2="0%">
                         <stop offset="0%" stop-color="#1e3a8a"/>
                         <stop offset="16%" stop-color="#1d4ed8"/>
@@ -603,11 +806,6 @@
                         <stop offset="45%" stop-color="#dc2626"/>
                         <stop offset="100%" stop-color="#991b1b"/>
                     </linearGradient>
-                    <linearGradient id="gold-ribbon" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stop-color="#fef08a"/>
-                        <stop offset="50%" stop-color="#f59e0b"/>
-                        <stop offset="100%" stop-color="#b45309"/>
-                    </linearGradient>
                     <radialGradient id="candle-glow" cx="50%" cy="50%" r="50%">
                         <stop offset="0%" stop-color="#fef08a" stop-opacity="0.92"/>
                         <stop offset="45%" stop-color="#fbbf24" stop-opacity="0.36"/>
@@ -618,7 +816,7 @@
                         <stop offset="100%" stop-color="#fef3c7"/>
                     </linearGradient>
                     <filter id="bouquet-shadow" x="-16%" y="-16%" width="132%" height="132%">
-                        <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#061228" flood-opacity="0.34"/>
+                        <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#061228" flood-opacity="0.32"/>
                     </filter>
                     <filter id="petal-shadow" x="-15%" y="-15%" width="130%" height="130%">
                         <feDropShadow dx="0" dy="3" stdDeviation="3.2" flood-color="#0a1b34" flood-opacity="0.3"/>
@@ -627,196 +825,209 @@
 
                 <!-- Faint Twinkling Stars & Moonlit Halo -->
                 <g id="layer-stars"></g>
-                <ellipse cx="450" cy="370" rx="390" ry="370" fill="url(#bouquet-halo)"/>
+                <ellipse cx="450" cy="340" rx="370" ry="340" fill="url(#bouquet-halo)"/>
 
-                <!-- Soft Winter Snowdrift Ground -->
-                <g id="layer-snowdrifts">
-                    <path d="M -120 792 Q 160 726 450 752 Q 740 726 1020 792 L 1020 960 L -120 960 Z" fill="url(#snow-back-grad)"/>
-                    <path d="M -120 822 Q 200 764 460 794 Q 720 764 1020 818 L 1020 960 L -120 960 Z" fill="url(#snow-front-grad)"/>
-                    <ellipse cx="450" cy="838" rx="126" ry="20" fill="#0f2f57" opacity="0.22"/>
-                    <ellipse cx="226" cy="836" rx="82" ry="18" fill="#0f2f57" opacity="0.24"/>
-                    <ellipse cx="674" cy="836" rx="82" ry="18" fill="#0f2f57" opacity="0.24"/>
+                <!-- Soft Subtle Ground Contact Shadows (No rectangular white slab) -->
+                <g id="layer-ground-shadows">
+                    <ellipse cx="450" cy="816" rx="116" ry="16" fill="#0f2f57" opacity="0.20"/>
+                    <ellipse cx="226" cy="812" rx="76" ry="15" fill="#0f2f57" opacity="0.22"/>
+                    <ellipse cx="674" cy="812" rx="76" ry="15" fill="#0f2f57" opacity="0.22"/>
                 </g>
 
-                <!-- Stationary Blue Oriental Lily Bouquet -->
-                <g id="bouquet-stationary" filter="url(#bouquet-shadow)">
-                    <g id="layer-wrap-rear"></g>
-                    <g id="layer-foliage"></g>
-                    <g id="layer-gypsophila"></g>
-                    <g id="layer-lilies"></g>
+                <!-- Stationary Blue Oriental Lily Bouquet (Shifted cleanly into 0..845 viewBox) -->
+                <g transform="translate(0 -24)">
+                    <g id="bouquet-stationary" filter="url(#bouquet-shadow)">
+                        <g id="layer-wrap-rear"></g>
+                        <g id="layer-foliage"></g>
+                        <g id="layer-gypsophila"></g>
+                        <g id="layer-lilies"></g>
 
-                    <!-- Center Mini Panda peeking out of wrap with cozy striped winter scarf -->
-                    <g id="panda-mini" class="panda-group" transform="translate(450 492)">
-                        <circle cx="-30" cy="-26" r="14" fill="url(#panda-black-grad)"/>
-                        <circle cx="30" cy="-26" r="14" fill="url(#panda-black-grad)"/>
-                        <ellipse cx="0" cy="-2" rx="40" ry="34" fill="url(#panda-white-grad)"/>
-                        <ellipse cx="-16" cy="-5" rx="11" ry="9" transform="rotate(-14 -16 -5)" fill="url(#panda-black-grad)"/>
-                        <ellipse cx="16" cy="-5" rx="11" ry="9" transform="rotate(14 16 -5)" fill="url(#panda-black-grad)"/>
-                        <circle cx="-15" cy="-6" r="4.2" fill="#090d16"/>
-                        <circle cx="-13.6" cy="-7.6" r="1.5" fill="#ffffff"/>
-                        <circle cx="15" cy="-6" r="4.2" fill="#090d16"/>
-                        <circle cx="16.4" cy="-7.6" r="1.5" fill="#ffffff"/>
-                        <ellipse class="panda-eye-lid" cx="-15" cy="-6" rx="5.2" ry="4.8" fill="#1f2937"/>
-                        <ellipse class="panda-eye-lid" cx="15" cy="-6" rx="5.2" ry="4.8" fill="#1f2937"/>
-                        <ellipse cx="-25" cy="7" rx="7" ry="4" fill="#f9a8d4" opacity="0.58"/>
-                        <ellipse cx="25" cy="7" rx="7" ry="4" fill="#f9a8d4" opacity="0.58"/>
-                        <ellipse cx="0" cy="4" rx="4.5" ry="3.2" fill="#111827"/>
-                        <path d="M -6 10 Q -3 14 0 10 Q 3 14 6 10" fill="none" stroke="#1f2937" stroke-width="1.8" stroke-linecap="round"/>
-                        <!-- Cozy striped winter scarf -->
-                        <path d="M -30 22 Q 0 32 30 22 Q 33 32 28 38 Q 0 46 -28 38 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="1.1"/>
-                        <path d="M -18 25 L -16 40 M -4 28 L -4 42 M 10 27 L 10 41 M 22 24 L 20 39" stroke="#e0f2fe" stroke-width="2.4" opacity="0.82"/>
+                        <!-- Center Mini Panda peeking out of wrap with cozy striped winter scarf -->
+                        <g id="panda-mini" class="panda-group" transform="translate(450 492)">
+                            <circle cx="-30" cy="-26" r="14" fill="url(#panda-black-grad)"/>
+                            <circle cx="30" cy="-26" r="14" fill="url(#panda-black-grad)"/>
+                            <ellipse cx="0" cy="-2" rx="40" ry="34" fill="url(#panda-white-grad)"/>
+                            <ellipse cx="-16" cy="-5" rx="11" ry="9" transform="rotate(-14 -16 -5)" fill="url(#panda-black-grad)"/>
+                            <ellipse cx="16" cy="-5" rx="11" ry="9" transform="rotate(14 16 -5)" fill="url(#panda-black-grad)"/>
+                            <circle cx="-15" cy="-6" r="4.2" fill="#090d16"/>
+                            <circle cx="-13.6" cy="-7.6" r="1.5" fill="#ffffff"/>
+                            <circle cx="15" cy="-6" r="4.2" fill="#090d16"/>
+                            <circle cx="16.4" cy="-7.6" r="1.5" fill="#ffffff"/>
+                            <ellipse class="panda-eye-lid" cx="-15" cy="-6" rx="5.2" ry="4.8" fill="#1f2937"/>
+                            <ellipse class="panda-eye-lid" cx="15" cy="-6" rx="5.2" ry="4.8" fill="#1f2937"/>
+                            <ellipse cx="-25" cy="7" rx="7" ry="4" fill="#f9a8d4" opacity="0.58"/>
+                            <ellipse cx="25" cy="7" rx="7" ry="4" fill="#f9a8d4" opacity="0.58"/>
+                            <ellipse cx="0" cy="4" rx="4.5" ry="3.2" fill="#111827"/>
+                            <path d="M -6 10 Q -3 14 0 10 Q 3 14 6 10" fill="none" stroke="#1f2937" stroke-width="1.8" stroke-linecap="round"/>
+                            <path d="M -30 22 Q 0 32 30 22 Q 33 32 28 38 Q 0 46 -28 38 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="1.1"/>
+                            <path d="M -18 25 L -16 40 M -4 28 L -4 42 M 10 27 L 10 41 M 22 24 L 20 39" stroke="#e0f2fe" stroke-width="2.4" opacity="0.82"/>
+                        </g>
+
+                        <!-- Front Pleated Wrapping Collar & Skirt -->
+                        <g id="layer-wrap-front"></g>
+
+                        <!-- Mini Panda Paws peeking over paper rim -->
+                        <g id="panda-mini-paws">
+                            <ellipse cx="420" cy="518" rx="14" ry="10" transform="rotate(-12 420 518)" fill="url(#panda-black-grad)"/>
+                            <ellipse cx="480" cy="518" rx="14" ry="10" transform="rotate(12 480 518)" fill="url(#panda-black-grad)"/>
+                            <circle cx="415" cy="519" r="2.1" fill="#4b5563" opacity="0.65"/>
+                            <circle cx="425" cy="520" r="2.1" fill="#4b5563" opacity="0.65"/>
+                            <circle cx="475" cy="520" r="2.1" fill="#4b5563" opacity="0.65"/>
+                            <circle cx="485" cy="519" r="2.1" fill="#4b5563" opacity="0.65"/>
+                        </g>
+
+                        <!-- Double Satin Bow & Clickable Swaying "For Coli" Gift Tag -->
+                        <g id="layer-bow-tag"></g>
                     </g>
 
-                    <!-- Front Pleated Wrapping Collar & Skirt -->
-                    <g id="layer-wrap-front"></g>
-
-                    <!-- Mini Panda Paws peeking over paper rim -->
-                    <g id="panda-mini-paws">
-                        <ellipse cx="420" cy="518" rx="14" ry="10" transform="rotate(-12 420 518)" fill="url(#panda-black-grad)"/>
-                        <ellipse cx="480" cy="518" rx="14" ry="10" transform="rotate(12 480 518)" fill="url(#panda-black-grad)"/>
-                        <circle cx="415" cy="519" r="2.1" fill="#4b5563" opacity="0.65"/>
-                        <circle cx="425" cy="520" r="2.1" fill="#4b5563" opacity="0.65"/>
-                        <circle cx="475" cy="520" r="2.1" fill="#4b5563" opacity="0.65"/>
-                        <circle cx="485" cy="519" r="2.1" fill="#4b5563" opacity="0.65"/>
-                    </g>
-
-                    <!-- Double Satin Bow & Clickable Swaying "For Coli" Gift Tag -->
-                    <g id="layer-bow-tag"></g>
-                </g>
-
-                <!-- Left Panda: Santa Hat + Blue & Silver Gift Box -->
-                <g transform="translate(226 756) scale(1.02)">
-                    <g id="panda-left" class="panda-group panda-breathe">
-                        <ellipse cx="0" cy="18" rx="58" ry="52" fill="url(#panda-white-grad)"/>
-                        <path d="M -52 -6 Q -28 -26 0 -20 Q 28 -26 52 -6 Q 58 24 38 30 Q 0 10 -38 30 Q -58 24 -52 -6 Z" fill="url(#panda-black-grad)"/>
-                        <ellipse cx="4" cy="24" rx="34" ry="32" fill="url(#panda-white-grad)"/>
-                        <ellipse cx="-38" cy="58" rx="22" ry="18" transform="rotate(16 -38 58)" fill="url(#panda-black-grad)"/>
-                        <ellipse cx="40" cy="58" rx="22" ry="18" transform="rotate(-16 40 58)" fill="url(#panda-black-grad)"/>
-                        <ellipse cx="-38" cy="60" rx="10" ry="8" fill="#374151" opacity="0.7"/>
-                        <ellipse cx="40" cy="60" rx="10" ry="8" fill="#374151" opacity="0.7"/>
-                        <g transform="translate(4 -56) rotate(5)">
-                            <circle cx="-42" cy="-36" r="19" fill="url(#panda-black-grad)"/>
-                            <circle cx="42" cy="-36" r="19" fill="url(#panda-black-grad)"/>
-                            <ellipse cx="0" cy="0" rx="56" ry="48" fill="url(#panda-white-grad)"/>
-                            <ellipse cx="-22" cy="-2" rx="15" ry="12.5" transform="rotate(-14 -22 -2)" fill="url(#panda-black-grad)"/>
-                            <ellipse cx="22" cy="-2" rx="15" ry="12.5" transform="rotate(14 22 -2)" fill="url(#panda-black-grad)"/>
-                            <circle cx="-20" cy="-3" r="5.5" fill="#090d16"/>
-                            <circle cx="-18" cy="-5" r="2.1" fill="#ffffff"/>
-                            <circle cx="20" cy="-3" r="5.5" fill="#090d16"/>
-                            <circle cx="22" cy="-5" r="2.1" fill="#ffffff"/>
-                            <ellipse class="panda-eye-lid" cx="-20" cy="-3" rx="6.8" ry="6.2" fill="#1f2937"/>
-                            <ellipse class="panda-eye-lid" cx="20" cy="-3" rx="6.8" ry="6.2" fill="#1f2937"/>
-                            <ellipse cx="-35" cy="14" rx="10" ry="5.5" fill="#f9a8d4" opacity="0.58"/>
-                            <ellipse cx="35" cy="14" rx="10" ry="5.5" fill="#f9a8d4" opacity="0.58"/>
-                            <ellipse cx="0" cy="10" rx="6.2" ry="4.4" fill="#111827"/>
-                            <path d="M -8 19 Q -4 24 0 19 Q 4 24 8 19" fill="none" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
-                            <!-- Santa hat -->
-                            <g transform="translate(-8 -36) rotate(-14)">
-                                <path d="M -42 2 C -32 -52 16 -64 46 -26 C 32 -30 22 -26 42 2 Z" fill="url(#santa-red)" stroke="#991b1b" stroke-width="1"/>
-                                <circle cx="48" cy="-24" r="10.5" fill="#f8fafc"/>
-                                <rect x="-46" y="-4" width="90" height="17" rx="8.5" fill="#f8fafc"/>
+                    <!-- Left Panda: Santa Hat + Blue & Silver Gift Box -->
+                    <g transform="translate(226 756) scale(1.02)">
+                        <g id="panda-left" class="panda-group panda-breathe">
+                            <ellipse cx="0" cy="18" rx="58" ry="52" fill="url(#panda-white-grad)"/>
+                            <path d="M -52 -6 Q -28 -26 0 -20 Q 28 -26 52 -6 Q 58 24 38 30 Q 0 10 -38 30 Q -58 24 -52 -6 Z" fill="url(#panda-black-grad)"/>
+                            <ellipse cx="4" cy="24" rx="34" ry="32" fill="url(#panda-white-grad)"/>
+                            <ellipse cx="-38" cy="58" rx="22" ry="18" transform="rotate(16 -38 58)" fill="url(#panda-black-grad)"/>
+                            <ellipse cx="40" cy="58" rx="22" ry="18" transform="rotate(-16 40 58)" fill="url(#panda-black-grad)"/>
+                            <ellipse cx="-38" cy="60" rx="10" ry="8" fill="#374151" opacity="0.7"/>
+                            <ellipse cx="40" cy="60" rx="10" ry="8" fill="#374151" opacity="0.7"/>
+                            <g transform="translate(4 -56) rotate(5)">
+                                <circle cx="-42" cy="-36" r="19" fill="url(#panda-black-grad)"/>
+                                <circle cx="42" cy="-36" r="19" fill="url(#panda-black-grad)"/>
+                                <ellipse cx="0" cy="0" rx="56" ry="48" fill="url(#panda-white-grad)"/>
+                                <ellipse cx="-22" cy="-2" rx="15" ry="12.5" transform="rotate(-14 -22 -2)" fill="url(#panda-black-grad)"/>
+                                <ellipse cx="22" cy="-2" rx="15" ry="12.5" transform="rotate(14 22 -2)" fill="url(#panda-black-grad)"/>
+                                <circle cx="-20" cy="-3" r="5.5" fill="#090d16"/>
+                                <circle cx="-18" cy="-5" r="2.1" fill="#ffffff"/>
+                                <circle cx="20" cy="-3" r="5.5" fill="#090d16"/>
+                                <circle cx="22" cy="-5" r="2.1" fill="#ffffff"/>
+                                <ellipse class="panda-eye-lid" cx="-20" cy="-3" rx="6.8" ry="6.2" fill="#1f2937"/>
+                                <ellipse class="panda-eye-lid" cx="20" cy="-3" rx="6.8" ry="6.2" fill="#1f2937"/>
+                                <ellipse cx="-35" cy="14" rx="10" ry="5.5" fill="#f9a8d4" opacity="0.58"/>
+                                <ellipse cx="35" cy="14" rx="10" ry="5.5" fill="#f9a8d4" opacity="0.58"/>
+                                <ellipse cx="0" cy="10" rx="6.2" ry="4.4" fill="#111827"/>
+                                <path d="M -8 19 Q -4 24 0 19 Q 4 24 8 19" fill="none" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+                                <g transform="translate(-8 -36) rotate(-14)">
+                                    <path d="M -42 2 C -32 -52 16 -64 46 -26 C 32 -30 22 -26 42 2 Z" fill="url(#santa-red)" stroke="#991b1b" stroke-width="1"/>
+                                    <circle cx="48" cy="-24" r="10.5" fill="#f8fafc"/>
+                                    <rect x="-46" y="-4" width="90" height="17" rx="8.5" fill="#f8fafc"/>
+                                </g>
                             </g>
-                        </g>
-                        <!-- Blue & silver gift box -->
-                        <g transform="translate(26 16) rotate(6)">
-                            <rect x="-24" y="-20" width="48" height="40" rx="6" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.4"/>
-                            <rect x="-5" y="-20" width="10" height="40" fill="#e2e8f0"/>
-                            <rect x="-24" y="-5" width="48" height="10" fill="#e2e8f0"/>
-                            <path d="M 0 -20 C -16 -34 -22 -20 0 -20 Z M 0 -20 C 16 -34 22 -20 0 -20 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.9"/>
-                        </g>
-                        <ellipse cx="-16" cy="18" rx="16" ry="12" transform="rotate(24 -16 18)" fill="url(#panda-black-grad)"/>
-                        <ellipse cx="48" cy="18" rx="15" ry="12" transform="rotate(-24 48 18)" fill="url(#panda-black-grad)"/>
-                    </g>
-                </g>
-
-                <!-- Right Panda: Sky-Blue Birthday Party Hat + Cupcake & Flickering Candle -->
-                <g transform="translate(674 756) scale(1.02)">
-                    <g id="panda-right" class="panda-group panda-breathe delay">
-                        <ellipse cx="0" cy="18" rx="58" ry="52" fill="url(#panda-white-grad)"/>
-                        <path d="M -52 -6 Q -28 -26 0 -20 Q 28 -26 52 -6 Q 58 24 38 30 Q 0 10 -38 30 Q -58 24 -52 -6 Z" fill="url(#panda-black-grad)"/>
-                        <ellipse cx="-4" cy="24" rx="34" ry="32" fill="url(#panda-white-grad)"/>
-                        <ellipse cx="-40" cy="58" rx="22" ry="18" transform="rotate(16 -40 58)" fill="url(#panda-black-grad)"/>
-                        <ellipse cx="38" cy="58" rx="22" ry="18" transform="rotate(-16 38 58)" fill="url(#panda-black-grad)"/>
-                        <ellipse cx="-40" cy="60" rx="10" ry="8" fill="#374151" opacity="0.7"/>
-                        <ellipse cx="38" cy="60" rx="10" ry="8" fill="#374151" opacity="0.7"/>
-                        <g transform="translate(-4 -56) rotate(-5)">
-                            <circle cx="-42" cy="-36" r="19" fill="url(#panda-black-grad)"/>
-                            <circle cx="42" cy="-36" r="19" fill="url(#panda-black-grad)"/>
-                            <ellipse cx="0" cy="0" rx="56" ry="48" fill="url(#panda-white-grad)"/>
-                            <ellipse cx="-22" cy="-2" rx="15" ry="12.5" transform="rotate(-14 -22 -2)" fill="url(#panda-black-grad)"/>
-                            <ellipse cx="22" cy="-2" rx="15" ry="12.5" transform="rotate(14 22 -2)" fill="url(#panda-black-grad)"/>
-                            <circle cx="-20" cy="-3" r="5.5" fill="#090d16"/>
-                            <circle cx="-18" cy="-5" r="2.1" fill="#ffffff"/>
-                            <circle cx="20" cy="-3" r="5.5" fill="#090d16"/>
-                            <circle cx="22" cy="-5" r="2.1" fill="#ffffff"/>
-                            <ellipse class="panda-eye-lid" cx="-20" cy="-3" rx="6.8" ry="6.2" fill="#1f2937"/>
-                            <ellipse class="panda-eye-lid" cx="20" cy="-3" rx="6.8" ry="6.2" fill="#1f2937"/>
-                            <ellipse cx="-35" cy="14" rx="10" ry="5.5" fill="#f9a8d4" opacity="0.58"/>
-                            <ellipse cx="35" cy="14" rx="10" ry="5.5" fill="#f9a8d4" opacity="0.58"/>
-                            <ellipse cx="0" cy="10" rx="6.2" ry="4.4" fill="#111827"/>
-                            <path d="M -8 19 Q -4 24 0 19 Q 4 24 8 19" fill="none" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
-                            <!-- Sky-blue birthday party hat -->
-                            <g transform="translate(8 -34) rotate(15)">
-                                <path d="M -28 2 L 0 -64 L 28 2 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="1.2"/>
-                                <circle cx="-8" cy="-16" r="4" fill="#fef08a"/>
-                                <circle cx="10" cy="-12" r="3.6" fill="#f0f9ff"/>
-                                <circle cx="2" cy="-34" r="4" fill="#fef08a"/>
-                                <circle cx="-6" cy="-42" r="2.8" fill="#bae6fd"/>
-                                <circle cx="0" cy="-66" r="9" fill="#ffffff"/>
+                            <g transform="translate(26 16) rotate(6)">
+                                <rect x="-24" y="-20" width="48" height="40" rx="6" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.4"/>
+                                <rect x="-5" y="-20" width="10" height="40" fill="#e2e8f0"/>
+                                <rect x="-24" y="-5" width="48" height="10" fill="#e2e8f0"/>
+                                <path d="M 0 -20 C -16 -34 -22 -20 0 -20 Z M 0 -20 C 16 -34 22 -20 0 -20 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.9"/>
                             </g>
+                            <ellipse cx="-16" cy="18" rx="16" ry="12" transform="rotate(24 -16 18)" fill="url(#panda-black-grad)"/>
+                            <ellipse cx="48" cy="18" rx="15" ry="12" transform="rotate(-24 48 18)" fill="url(#panda-black-grad)"/>
                         </g>
-                        <!-- Birthday cupcake -->
-                        <g transform="translate(22 14)">
-                            <path d="M -18 0 L 18 0 L 13 24 L -13 24 Z" fill="#f472b6" stroke="#be185d" stroke-width="1.1"/>
-                            <line x1="-8" y1="2" x2="-6" y2="23" stroke="#fbcfe8" stroke-width="1.4" opacity="0.7"/>
-                            <line x1="0" y1="2" x2="0" y2="23" stroke="#fbcfe8" stroke-width="1.4" opacity="0.7"/>
-                            <line x1="8" y1="2" x2="6" y2="23" stroke="#fbcfe8" stroke-width="1.4" opacity="0.7"/>
-                            <path d="M -21 0 C -22 -14 -8 -18 0 -22 C 8 -18 22 -14 21 0 Z" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
-                            <circle cx="-9" cy="-8" r="2" fill="#38bdf8"/>
-                            <circle cx="7" cy="-9" r="2" fill="#f472b6"/>
-                            <circle cx="0" cy="-4" r="2" fill="#f59e0b"/>
-                            <circle cx="-4" cy="-14" r="1.8" fill="#34d399"/>
-                            <rect x="-3" y="-42" width="6" height="22" rx="2" fill="#fde68a" stroke="#d97706" stroke-width="0.9"/>
-                            <line x1="-3" y1="-34" x2="3" y2="-38" stroke="#38bdf8" stroke-width="1.8"/>
-                            <line x1="-3" y1="-26" x2="3" y2="-30" stroke="#38bdf8" stroke-width="1.8"/>
-                        </g>
-                        <ellipse cx="-2" cy="18" rx="15" ry="12" transform="rotate(20 -2 18)" fill="url(#panda-black-grad)"/>
-                        <ellipse cx="44" cy="18" rx="15" ry="12" transform="rotate(-22 44 18)" fill="url(#panda-black-grad)"/>
                     </g>
-                </g>
 
-                <!-- Flickering Birthday Candle Flame -->
-                <g class="candle-flame">
-                    <circle cx="696" cy="705" r="26" fill="url(#candle-glow)"/>
-                    <path d="M 696 694 C 702 701 703 710 696 713 C 689 710 690 701 696 694 Z" fill="#f59e0b"/>
-                    <path d="M 696 698 C 699 703 699 708 696 710 C 693 708 693 703 696 698 Z" fill="#fef08a"/>
+                    <!-- Right Panda: Sky-Blue Birthday Party Hat + Cupcake & Flickering Candle -->
+                    <g transform="translate(674 756) scale(1.02)">
+                        <g id="panda-right" class="panda-group panda-breathe delay">
+                            <ellipse cx="0" cy="18" rx="58" ry="52" fill="url(#panda-white-grad)"/>
+                            <path d="M -52 -6 Q -28 -26 0 -20 Q 28 -26 52 -6 Q 58 24 38 30 Q 0 10 -38 30 Q -58 24 -52 -6 Z" fill="url(#panda-black-grad)"/>
+                            <ellipse cx="-4" cy="24" rx="34" ry="32" fill="url(#panda-white-grad)"/>
+                            <ellipse cx="-40" cy="58" rx="22" ry="18" transform="rotate(16 -40 58)" fill="url(#panda-black-grad)"/>
+                            <ellipse cx="38" cy="58" rx="22" ry="18" transform="rotate(-16 38 58)" fill="url(#panda-black-grad)"/>
+                            <ellipse cx="-40" cy="60" rx="10" ry="8" fill="#374151" opacity="0.7"/>
+                            <ellipse cx="38" cy="60" rx="10" ry="8" fill="#374151" opacity="0.7"/>
+                            <g transform="translate(-4 -56) rotate(-5)">
+                                <circle cx="-42" cy="-36" r="19" fill="url(#panda-black-grad)"/>
+                                <circle cx="42" cy="-36" r="19" fill="url(#panda-black-grad)"/>
+                                <ellipse cx="0" cy="0" rx="56" ry="48" fill="url(#panda-white-grad)"/>
+                                <ellipse cx="-22" cy="-2" rx="15" ry="12.5" transform="rotate(-14 -22 -2)" fill="url(#panda-black-grad)"/>
+                                <ellipse cx="22" cy="-2" rx="15" ry="12.5" transform="rotate(14 22 -2)" fill="url(#panda-black-grad)"/>
+                                <circle cx="-20" cy="-3" r="5.5" fill="#090d16"/>
+                                <circle cx="-18" cy="-5" r="2.1" fill="#ffffff"/>
+                                <circle cx="20" cy="-3" r="5.5" fill="#090d16"/>
+                                <circle cx="22" cy="-5" r="2.1" fill="#ffffff"/>
+                                <ellipse class="panda-eye-lid" cx="-20" cy="-3" rx="6.8" ry="6.2" fill="#1f2937"/>
+                                <ellipse class="panda-eye-lid" cx="20" cy="-3" rx="6.8" ry="6.2" fill="#1f2937"/>
+                                <ellipse cx="-35" cy="14" rx="10" ry="5.5" fill="#f9a8d4" opacity="0.58"/>
+                                <ellipse cx="35" cy="14" rx="10" ry="5.5" fill="#f9a8d4" opacity="0.58"/>
+                                <ellipse cx="0" cy="10" rx="6.2" ry="4.4" fill="#111827"/>
+                                <path d="M -8 19 Q -4 24 0 19 Q 4 24 8 19" fill="none" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+                                <g transform="translate(8 -34) rotate(15)">
+                                    <path d="M -28 2 L 0 -64 L 28 2 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="1.2"/>
+                                    <circle cx="-8" cy="-16" r="4" fill="#fef08a"/>
+                                    <circle cx="10" cy="-12" r="3.6" fill="#f0f9ff"/>
+                                    <circle cx="2" cy="-34" r="4" fill="#fef08a"/>
+                                    <circle cx="-6" cy="-42" r="2.8" fill="#bae6fd"/>
+                                    <circle cx="0" cy="-66" r="9" fill="#ffffff"/>
+                                </g>
+                            </g>
+                            <g transform="translate(22 14)">
+                                <path d="M -18 0 L 18 0 L 13 24 L -13 24 Z" fill="#f472b6" stroke="#be185d" stroke-width="1.1"/>
+                                <line x1="-8" y1="2" x2="-6" y2="23" stroke="#fbcfe8" stroke-width="1.4" opacity="0.7"/>
+                                <line x1="0" y1="2" x2="0" y2="23" stroke="#fbcfe8" stroke-width="1.4" opacity="0.7"/>
+                                <line x1="8" y1="2" x2="6" y2="23" stroke="#fbcfe8" stroke-width="1.4" opacity="0.7"/>
+                                <path d="M -21 0 C -22 -14 -8 -18 0 -22 C 8 -18 22 -14 21 0 Z" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
+                                <circle cx="-9" cy="-8" r="2" fill="#38bdf8"/>
+                                <circle cx="7" cy="-9" r="2" fill="#f472b6"/>
+                                <circle cx="0" cy="-4" r="2" fill="#f59e0b"/>
+                                <circle cx="-4" cy="-14" r="1.8" fill="#34d399"/>
+                                <rect x="-3" y="-42" width="6" height="22" rx="2" fill="#fde68a" stroke="#d97706" stroke-width="0.9"/>
+                                <line x1="-3" y1="-34" x2="3" y2="-38" stroke="#38bdf8" stroke-width="1.8"/>
+                                <line x1="-3" y1="-26" x2="3" y2="-30" stroke="#38bdf8" stroke-width="1.8"/>
+                            </g>
+                            <ellipse cx="-2" cy="18" rx="15" ry="12" transform="rotate(20 -2 18)" fill="url(#panda-black-grad)"/>
+                            <ellipse cx="44" cy="18" rx="15" ry="12" transform="rotate(-22 44 18)" fill="url(#panda-black-grad)"/>
+                        </g>
+                    </g>
+
+                    <!-- Flickering Birthday Candle Flame -->
+                    <g class="candle-flame">
+                        <circle cx="696" cy="705" r="26" fill="url(#candle-glow)"/>
+                        <path d="M 696 694 C 702 701 703 710 696 713 C 689 710 690 701 696 694 Z" fill="#f59e0b"/>
+                        <path d="M 696 698 C 699 703 699 708 696 710 C 693 708 693 703 696 698 Z" fill="#fef08a"/>
+                    </g>
                 </g>
             </svg>
         </main>
 
-        <!-- Ultra-Simple Bottom Glass Pill Dock (Strictly Play, Stop, Note ONLY) -->
+        <!-- Upgraded Compact Clickable Music Dock -->
         <footer class="dock-wrap">
+            <div id="autoplayHint" class="autoplay-hint">Tap Play or choose a song 💙</div>
             <div class="dock" id="dock">
+                <!-- Row 1: Clickable Song Switcher -->
+                <div class="track-switcher" role="tablist" aria-label="Select song">
+                    <button id="trackChristmasBtn" class="track-pill active" type="button" role="tab" aria-selected="true">🎄 Christmas</button>
+                    <button id="trackBirthdayBtn" class="track-pill" type="button" role="tab" aria-selected="false">🎂 Birthday</button>
+                </div>
+
+                <!-- Slim Progress Seek Bar -->
+                <div class="seek-row">
+                    <span id="timeCurrent" class="time-label">0:00</span>
+                    <input id="seekBar" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek song progress">
+                    <span id="timeDuration" class="time-label">0:00</span>
+                </div>
+
+                <!-- Row 2: Action Buttons -->
                 <div class="dock-btn-row">
-                    <button id="btnPlay" class="dock-btn play-highlight" type="button">▶ Play</button>
-                    <button id="btnStop" class="dock-btn" type="button">■ Stop</button>
-                    <button id="btnNote" class="dock-btn" type="button">Note</button>
+                    <button id="playBtn" class="dock-btn play-primary" type="button">▶ Play</button>
+                    <button id="stopBtn" class="dock-btn" type="button">■ Stop</button>
+                    <button id="noteBtn" class="dock-btn" type="button">Note</button>
                 </div>
             </div>
         </footer>
     </div>
 
-    <!-- Full-Viewport Falling Snowfall Canvas -->
+    <!-- Full-Viewport Falling Snowfall & Sparkle Tap Canvas -->
     <canvas id="snow-canvas" aria-hidden="true"></canvas>
 
     <!-- Personal Note Modal (Hidden until clicked) -->
     <div id="noteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="noteHeading">
         <div class="modal-card">
+            <span class="modal-corner tl" aria-hidden="true">❄️</span>
             <button id="closeNoteBtn" class="modal-close" type="button" aria-label="Close note">×</button>
             <h2 id="noteHeading" class="modal-heading">for you, mah baby coli 💙</h2>
             <p class="modal-text">Happy 20th Birthday to you and Merry Christmas! hohohohoho</p>
-            <p class="modal-text">Thank you for being my safe space always, aaaaaaaaaa (wala maisip).</p>
-            <p class="modal-text">De, I hope na maging happy ka sa kaarawan mo. This is our first Christmas together—hindi nga lang magkasama, pero basta ito ang una (bawal umangal). Thank you for everything, baby, and I'm so lucky to have you.</p>
+            <p class="modal-text">Thank you for being my safe space always aaaaaaaaaa (wala akong maisip haha).</p>
+            <p class="modal-text">De, I hope na maging happy ka sa kaarawan mo. This is our first Christmas together—hindi nga lang magkasama, basta ito ang una (bawal umangal). Thank you for everything, baby, and I'm so lucky to have you.</p>
+            <span class="modal-corner bl" aria-hidden="true">💙</span>
+            <span class="modal-corner br" aria-hidden="true">❄️</span>
         </div>
     </div>
 
@@ -837,7 +1048,7 @@
             return node;
         }
 
-        let seed = 20261225;
+        let seed = 773915;
         function rand() {
             seed = (seed * 16807) % 2147483647;
             return (seed - 1) / 2147483646;
@@ -852,10 +1063,10 @@
             bokehLayer.innerHTML = '';
             const colors = ['#fde68a', '#bae6fd', '#7dd3fc', '#fef3c7', '#93c5fd'];
             const spots = [
-                [4, 6, 38], [11, 14, 24], [6, 22, 18], [17, 7, 16],
-                [92, 8, 34], [85, 16, 22], [95, 24, 18], [80, 6, 15],
-                [5, 86, 40], [14, 92, 26], [8, 74, 18], [20, 84, 14],
-                [93, 88, 38], [84, 92, 24], [91, 74, 18], [78, 85, 14]
+                [4, 6, 36], [11, 14, 22], [6, 22, 16], [17, 7, 15],
+                [92, 8, 32], [85, 16, 20], [95, 24, 16], [80, 6, 14],
+                [5, 86, 38], [14, 92, 24], [8, 74, 16], [20, 84, 13],
+                [93, 88, 36], [84, 92, 22], [91, 74, 16], [78, 85, 13]
             ];
             spots.forEach(([x, y, size], idx) => {
                 const dot = document.createElement('div');
@@ -899,9 +1110,9 @@
 
         function buildStars() {
             if (!layerStars) return;
-            for (let i = 0; i < 42; i++) {
+            for (let i = 0; i < 40; i++) {
                 const x = 28 + rand() * 844;
-                const y = 26 + rand() * 410;
+                const y = 20 + rand() * 380;
                 const r = rand() < 0.24 ? 2.4 : 1.0 + rand() * 1.1;
                 const delay = (rand() * 3.8).toFixed(2);
                 const dur = (2.8 + rand() * 2.6).toFixed(2);
@@ -1007,7 +1218,6 @@
 
         function buildFoliage() {
             if (!layerFoliage) return;
-            // Bundled emerald stems peeking out onto the snowdrift shadow
             for (let i = -4; i <= 4; i++) {
                 const topX = 450 + i * 6.5;
                 const botX = 450 + i * 9.8;
@@ -1206,31 +1416,28 @@
 
         function buildLilies() {
             if (!layerLilies) return;
-            // Buds framing upper silhouette
-            drawLilyBud(layerLilies, 378, 178, -22, 0.88);
-            drawLilyBud(layerLilies, 522, 178, 22, 0.88);
-            drawLilyBud(layerLilies, 232, 315, -50, 0.82);
-            drawLilyBud(layerLilies, 668, 315, 50, 0.82);
+            // 3 pointed blue lily buds framing the rounded crown
+            drawLilyBud(layerLilies, 376, 178, -22, 0.9);
+            drawLilyBud(layerLilies, 524, 178, 22, 0.9);
+            drawLilyBud(layerLilies, 450, 146, 0, 0.78);
 
-            // Lush dome arranged above and around the mini panda (unobstructed face at x=410..490, y=456..524)
+            // 9 lush open blue Oriental lilies across the rounded dome
             const blooms = [
-                { x: 450, y: 195, scale: 0.78, rot: 8, sqY: 0.86, deep: true },
-                { x: 322, y: 232, scale: 0.78, rot: -24, sqY: 0.88, deep: true },
-                { x: 578, y: 232, scale: 0.78, rot: 24, sqY: 0.88, deep: true },
-                { x: 248, y: 355, scale: 0.78, rot: -46, sqY: 0.86, deep: true },
-                { x: 652, y: 355, scale: 0.78, rot: 46, sqY: 0.86, deep: true },
-                { x: 295, y: 428, scale: 0.76, rot: -28, sqY: 0.90, dew: true },
-                { x: 605, y: 428, scale: 0.76, rot: 28, sqY: 0.90, dew: true },
-                { x: 372, y: 336, scale: 0.80, rot: -14, sqY: 0.94, dew: true },
-                { x: 528, y: 336, scale: 0.80, rot: 14, sqY: 0.94, dew: true },
-                { x: 450, y: 306, scale: 0.94, rot: -2, sqY: 1.0, isHero: true, dew: true }
+                { x: 322, y: 234, scale: 0.78, rot: -24, sqY: 0.88, deep: true },
+                { x: 578, y: 234, scale: 0.78, rot: 24, sqY: 0.88, deep: true },
+                { x: 248, y: 356, scale: 0.78, rot: -46, sqY: 0.86, deep: true },
+                { x: 652, y: 356, scale: 0.78, rot: 46, sqY: 0.86, deep: true },
+                { x: 296, y: 428, scale: 0.76, rot: -28, sqY: 0.90, dew: true },
+                { x: 604, y: 428, scale: 0.76, rot: 28, sqY: 0.90, dew: true },
+                { x: 372, y: 334, scale: 0.80, rot: -14, sqY: 0.94, dew: true },
+                { x: 528, y: 334, scale: 0.80, rot: 14, sqY: 0.94, dew: true },
+                { x: 450, y: 298, scale: 0.96, rot: -2, sqY: 1.0, isHero: true, dew: true }
             ];
             for (const b of blooms) drawLilyBloom(layerLilies, b);
         }
 
         function buildFrontWrap() {
             if (!layerWrapFront) return;
-            // Flared lower wrap skirt resting cleanly on snowdrift shadow
             svgEl('path', {
                 d: 'M 404 620 L 496 620 L 558 814 L 450 826 L 342 814 Z',
                 fill: 'url(#wrap-skirt-main)',
@@ -1240,7 +1447,6 @@
             svgEl('path', { d: 'M 478 620 L 450 620 L 476 824 L 532 816 Z', fill: 'url(#wrap-skirt-light)', opacity: 0.82 }, layerWrapFront);
             svgEl('path', { d: 'M 350 802 L 450 814 L 550 802', fill: 'none', stroke: '#e0f2fe', 'stroke-width': 1.5, opacity: 0.86 }, layerWrapFront);
 
-            // Low-cut front collar dipping snugly under mini panda's scarf & paws (y=518)
             svgEl('path', {
                 d: 'M 284 466 L 450 526 L 410 620 L 396 610 Z',
                 fill: 'url(#wrap-collar-pearl)', stroke: '#ffffff', 'stroke-width': 2
@@ -1263,7 +1469,6 @@
             const wy = 620;
             svgEl('rect', { x: 396, y: wy + 8, width: 108, height: 13, rx: 6, fill: '#0c1a38', opacity: 0.34 }, layerBowTag);
 
-            // Swallowtail ribbon tails
             svgEl('path', {
                 d: 'M 440 626 Q 402 688 380 762 L 402 746 L 418 766 Q 426 692 446 626 Z',
                 fill: 'url(#satin-loop-a)', stroke: '#dbeafe', 'stroke-width': 1.1
@@ -1273,13 +1478,11 @@
                 fill: 'url(#satin-loop-b)', stroke: '#dbeafe', 'stroke-width': 1.1
             }, layerBowTag);
 
-            // Horizontal satin waist band
             svgEl('rect', {
                 x: 398, y: wy - 12, width: 104, height: 24, rx: 9,
                 fill: 'url(#satin-band)', stroke: '#dbeafe', 'stroke-width': 1.2
             }, layerBowTag);
 
-            // Double satin bow loops
             svgEl('path', {
                 d: `M 450 ${wy} C 392 ${wy - 44}, 346 ${wy - 22}, 364 ${wy + 12} C 378 ${wy + 40}, 414 ${wy + 30}, 450 ${wy + 4} Z`,
                 fill: 'url(#satin-loop-a)', stroke: '#e0f2fe', 'stroke-width': 1.2
@@ -1297,7 +1500,6 @@
                 fill: 'url(#satin-loop-a)', opacity: 0.92
             }, layerBowTag);
 
-            // Center knot + pearl & royal blue heart pin
             svgEl('rect', {
                 x: 434, y: wy - 15, width: 32, height: 30, rx: 10,
                 fill: 'url(#satin-band)', stroke: '#e0f2fe', 'stroke-width': 1.3
@@ -1308,7 +1510,6 @@
                 fill: '#2563eb'
             }, layerBowTag);
 
-            // Clickable Swaying "For Coli" Gift Tag (pivots around 458, 632 to match CSS .tag-sway)
             const tagBtn = svgEl('g', {
                 id: 'giftTagBtn',
                 class: 'tag-sway',
@@ -1361,13 +1562,15 @@
             subTxt.textContent = 'tap to read';
         }
 
-        buildStars();
-        buildRearWrap();
-        buildFoliage();
-        buildGypsophila();
-        buildLilies();
-        buildFrontWrap();
-        buildBowAndTag();
+        function initSceneSVG() {
+            buildStars();
+            buildRearWrap();
+            buildFoliage();
+            buildGypsophila();
+            buildLilies();
+            buildFrontWrap();
+            buildBowAndTag();
+        }
 
         // ------------------------------------------------------------------
         // 4. Staggered Gentle Panda Eye Blinking
@@ -1384,18 +1587,16 @@
                 }, 150);
             }, delay);
         }
-        scheduleBlink('panda-mini', 2400, 4800);
-        scheduleBlink('panda-left', 3100, 5600);
-        scheduleBlink('panda-right', 2800, 5200);
 
         // ------------------------------------------------------------------
-        // 5. Full-Viewport Falling Snowfall Canvas
+        // 5. Full-Viewport Falling Snowfall & Tap Sparkle Burst Canvas
         // ------------------------------------------------------------------
         const snowCanvas = document.getElementById('snow-canvas');
         const snowCtx = snowCanvas ? snowCanvas.getContext('2d') : null;
         let snowW = window.innerWidth;
         let snowH = window.innerHeight;
         let flakes = [];
+        let sparkles = [];
         let snowRAF = null;
 
         function resizeSnow() {
@@ -1413,7 +1614,7 @@
                 flakes.push({
                     x: Math.random() * snowW,
                     y: Math.random() * snowH,
-                    r: 1.1 + Math.random() * 2.9,
+                    r: 1.1 + Math.random() * 2.8,
                     vy: 0.45 + Math.random() * 1.15,
                     vx: (Math.random() - 0.5) * 0.42,
                     swayAmp: 0.35 + Math.random() * 0.85,
@@ -1424,12 +1625,36 @@
             }
         }
 
+        function spawnSparkles(cx, cy) {
+            const palette = ['#e0f2fe', '#7dd3fc', '#fde68a', '#ffffff'];
+            for (let i = 0; i < 14; i++) {
+                const angle = (Math.PI * 2 * i) / 14 + (Math.random() - 0.5) * 0.35;
+                const speed = 1.2 + Math.random() * 2.8;
+                sparkles.push({
+                    x: cx,
+                    y: cy,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed - 0.6,
+                    size: 2.2 + Math.random() * 3.0,
+                    life: 1,
+                    decay: 0.022 + Math.random() * 0.018,
+                    color: palette[i % palette.length]
+                });
+            }
+        }
+
+        document.addEventListener('pointerdown', (e) => {
+            if (e.target && e.target.closest && e.target.closest('.dock, .modal-card, .theme-toggle')) return;
+            spawnSparkles(e.clientX, e.clientY);
+        }, { passive: true });
+
         function animateSnow() {
             if (!snowCtx) return;
             if (snowRAF) cancelAnimationFrame(snowRAF);
             const step = () => {
                 snowCtx.clearRect(0, 0, snowW, snowH);
                 const isSky = document.body.classList.contains('theme-sky');
+
                 for (const f of flakes) {
                     f.swayPhase += f.swaySpeed;
                     f.x += f.vx + Math.sin(f.swayPhase) * f.swayAmp * 0.45;
@@ -1449,245 +1674,386 @@
                         : `rgba(240, 249, 255, ${f.alpha.toFixed(2)})`;
                     snowCtx.fill();
                 }
+
+                for (let i = sparkles.length - 1; i >= 0; i--) {
+                    const s = sparkles[i];
+                    s.x += s.vx;
+                    s.y += s.vy;
+                    s.vy += 0.04;
+                    s.life -= s.decay;
+                    if (s.life <= 0) {
+                        sparkles.splice(i, 1);
+                        continue;
+                    }
+                    snowCtx.save();
+                    snowCtx.globalAlpha = s.life;
+                    snowCtx.fillStyle = s.color;
+                    snowCtx.beginPath();
+                    snowCtx.arc(s.x, s.y, s.size * s.life, 0, Math.PI * 2);
+                    snowCtx.fill();
+                    snowCtx.restore();
+                }
+
                 snowRAF = requestAnimationFrame(step);
             };
             snowRAF = requestAnimationFrame(step);
         }
 
         // ------------------------------------------------------------------
-        // 6. Auto-Sequenced Music System (christmas.mp3 -> birthday.mp3)
-        //    MP3 with seamless built-in Web Audio Music Box fallback
+        // 6. Upgraded Music Dock (Clickable Christmas / Birthday + Seek Bar)
+        //    Real MP3 primary + Web Audio Music Box fallback strictly on error
         // ------------------------------------------------------------------
         const christmasAudio = document.getElementById('christmasAudio');
         const birthdayAudio = document.getElementById('birthdayAudio');
-        const btnPlay = document.getElementById('btnPlay');
-        const btnStop = document.getElementById('btnStop');
+        const trackChristmasBtn = document.getElementById('trackChristmasBtn');
+        const trackBirthdayBtn = document.getElementById('trackBirthdayBtn');
+        const playBtn = document.getElementById('playBtn');
+        const stopBtn = document.getElementById('stopBtn');
+        const seekBar = document.getElementById('seekBar');
+        const timeCurrent = document.getElementById('timeCurrent');
+        const timeDuration = document.getElementById('timeDuration');
+        const autoplayHint = document.getElementById('autoplayHint');
 
-        let isPlaying = false;
         let currentStage = 'christmas'; // 'christmas' | 'birthday'
-        let stoppedByUser = false;
-        let gestureUnlockAttached = false;
+        let isPlaying = false;
+        let usingSynthFallback = false;
+        let isSeeking = false;
+        let userStopped = false;
 
+        // Lightweight Web Audio API Music-Box Fallback state
         let audioCtx = null;
-        let scheduledNodes = [];
-        let transitionTimer = null;
+        let synthNodes = [];
         let synthEndTimer = null;
-        let synthStartTime = 0;
-        let synthDuration = 0;
+        let synthProgressTimer = null;
+        let synthStartTs = 0;
+        let synthDurationSec = 0;
+        let synthOffsetSec = 0;
 
         const NOTE_FREQ = {
-            C3: 130.81, D3: 146.83, E3: 164.81, F3: 174.61, G3: 196.00, A3: 220.00, B3: 246.94,
             C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23, G4: 392.00, A4: 440.00, B4: 493.88,
             C5: 523.25, D5: 587.33, E5: 659.25, F5: 698.46, G5: 783.99, A5: 880.00
         };
-
-        // ~22s "We Wish You a Merry Christmas"
         const CHRISTMAS_MELODY = [
             ['G4', 1], ['C5', 1], ['C5', 0.5], ['D5', 0.5], ['C5', 0.5], ['B4', 0.5], ['A4', 1], ['A4', 1],
             ['A4', 1], ['D5', 1], ['D5', 0.5], ['E5', 0.5], ['D5', 0.5], ['C5', 0.5], ['B4', 1], ['G4', 1],
             ['G4', 1], ['E5', 1], ['E5', 0.5], ['F5', 0.5], ['E5', 0.5], ['D5', 0.5], ['C5', 1], ['A4', 1],
-            ['G4', 0.5], ['G4', 0.5], ['A4', 1], ['D5', 1], ['B4', 1], ['C5', 2],
-            ['G4', 1], ['C5', 1], ['C5', 1], ['C5', 1], ['B4', 2], ['B4', 1], ['C5', 1], ['B4', 1],
-            ['A4', 1], ['G4', 2], ['D5', 1], ['E5', 1], ['D5', 1], ['C5', 1], ['G5', 1], ['G4', 1],
-            ['G4', 0.5], ['G4', 0.5], ['A4', 1], ['D5', 1], ['B4', 1], ['C5', 2.4]
+            ['G4', 0.5], ['G4', 0.5], ['A4', 1], ['D5', 1], ['B4', 1], ['C5', 2]
         ];
-
-        // ~20s "Happy Birthday to You"
         const BIRTHDAY_MELODY = [
             ['G4', 0.75], ['G4', 0.25], ['A4', 1], ['G4', 1], ['C5', 1], ['B4', 2],
             ['G4', 0.75], ['G4', 0.25], ['A4', 1], ['G4', 1], ['D5', 1], ['C5', 2],
             ['G4', 0.75], ['G4', 0.25], ['G5', 1], ['E5', 1], ['C5', 1], ['B4', 1], ['A4', 2],
-            ['F5', 0.75], ['F5', 0.25], ['E5', 1], ['C5', 1], ['D5', 1], ['C5', 2.6]
+            ['F5', 0.75], ['F5', 0.25], ['E5', 1], ['C5', 1], ['D5', 1], ['C5', 2.4]
         ];
 
-        function setPlayingUI(playing) {
-            isPlaying = playing;
-            btnPlay.classList.toggle('is-playing', playing);
-            btnPlay.classList.toggle('play-highlight', !playing);
+        function formatTime(sec) {
+            if (!isFinite(sec) || sec < 0) sec = 0;
+            const m = Math.floor(sec / 60);
+            const s = Math.floor(sec % 60);
+            return `${m}:${s < 10 ? '0' : ''}${s}`;
         }
 
-        function clearSynthAndTimers() {
-            if (transitionTimer) { clearTimeout(transitionTimer); transitionTimer = null; }
+        function getActiveAudio() {
+            return currentStage === 'christmas' ? christmasAudio : birthdayAudio;
+        }
+
+        function hideAutoplayHint() {
+            if (autoplayHint) autoplayHint.classList.remove('show');
+        }
+        function showAutoplayHint() {
+            if (autoplayHint) autoplayHint.classList.add('show');
+        }
+
+        function updateTrackPillsUI() {
+            const isXmas = currentStage === 'christmas';
+            if (trackChristmasBtn) {
+                trackChristmasBtn.classList.toggle('active', isXmas);
+                trackChristmasBtn.setAttribute('aria-selected', String(isXmas));
+            }
+            if (trackBirthdayBtn) {
+                trackBirthdayBtn.classList.toggle('active', !isXmas);
+                trackBirthdayBtn.setAttribute('aria-selected', String(!isXmas));
+            }
+        }
+
+        function updatePlayButtonUI(playing) {
+            isPlaying = playing;
+            if (playBtn) {
+                playBtn.textContent = playing ? '⏸ Pause' : '▶ Play';
+                playBtn.classList.toggle('is-playing', playing);
+                playBtn.classList.toggle('play-primary', !playing);
+            }
+        }
+
+        function updateProgressUI(cur, dur) {
+            if (!isSeeking && seekBar) {
+                const pct = dur > 0 ? Math.min(100, Math.max(0, (cur / dur) * 100)) : 0;
+                seekBar.value = String(pct);
+                seekBar.style.background = `linear-gradient(to right, var(--progress-accent) ${pct}%, var(--progress-track) ${pct}%)`;
+            }
+            if (timeCurrent) timeCurrent.textContent = formatTime(cur);
+            if (timeDuration) timeDuration.textContent = formatTime(dur);
+        }
+
+        function stopSynthOnly() {
             if (synthEndTimer) { clearTimeout(synthEndTimer); synthEndTimer = null; }
-            for (const n of scheduledNodes) {
+            if (synthProgressTimer) { clearInterval(synthProgressTimer); synthProgressTimer = null; }
+            for (const n of synthNodes) {
                 try { n.stop(0); n.disconnect(); } catch (e) {}
             }
-            scheduledNodes = [];
+            synthNodes = [];
         }
 
-        function stopAll(userClicked = false) {
-            if (userClicked) stoppedByUser = true;
-            clearSynthAndTimers();
-            christmasAudio.pause();
-            christmasAudio.currentTime = 0;
-            birthdayAudio.pause();
-            birthdayAudio.currentTime = 0;
-            currentStage = 'christmas';
-            setPlayingUI(false);
-        }
-
-        function onStageComplete(stage) {
-            clearSynthAndTimers();
-            if (stoppedByUser) return;
-            if (stage === 'christmas') {
-                playStage('birthday', false);
-            } else {
-                // Birthday finished — stop cleanly & reset to Christmas (no endless loop)
-                currentStage = 'christmas';
-                setPlayingUI(false);
-            }
-        }
-
-        function playSynthStage(stage) {
+        function playSynthFallback(stage, startOffset = 0) {
             const AC = window.AudioContext || window.webkitAudioContext;
-            if (!AC) {
-                setPlayingUI(false);
-                return;
-            }
+            if (!AC) { updatePlayButtonUI(false); return; }
             if (!audioCtx) audioCtx = new AC();
-            if (audioCtx.state === 'suspended') {
-                audioCtx.resume().catch(() => {});
-            }
+            if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
 
-            clearSynthAndTimers();
+            stopSynthOnly();
+            usingSynthFallback = true;
+            currentStage = stage;
+            updateTrackPillsUI();
+
             const isXmas = stage === 'christmas';
-            const bpm = isXmas ? 132 : 84;
+            const bpm = isXmas ? 132 : 86;
             const beatSec = 60 / bpm;
             const melody = isXmas ? CHRISTMAS_MELODY : BIRTHDAY_MELODY;
 
+            synthDurationSec = melody.reduce((acc, [, b]) => acc + b * beatSec, 0);
+            synthOffsetSec = Math.max(0, Math.min(startOffset, synthDurationSec));
+
             const master = audioCtx.createGain();
-            master.gain.value = 0.34;
+            master.gain.value = 0.28;
             master.connect(audioCtx.destination);
 
-            let cursor = audioCtx.currentTime + 0.06;
-            let totalSec = 0;
+            let cursor = audioCtx.currentTime + 0.05;
+            let elapsedScore = 0;
 
-            melody.forEach(([note, beats], idx) => {
+            melody.forEach(([note, beats]) => {
                 const dur = beats * beatSec;
-                const f = NOTE_FREQ[note] || 440;
-
-                const osc = audioCtx.createOscillator();
-                const g = audioCtx.createGain();
-                osc.type = 'sine';
-                osc.frequency.setValueAtTime(f, cursor);
-                g.gain.setValueAtTime(0.0001, cursor);
-                g.gain.linearRampToValueAtTime(0.42, cursor + 0.018);
-                g.gain.exponentialRampToValueAtTime(0.0001, cursor + dur + 0.45);
-                osc.connect(g);
-                g.connect(master);
-                osc.start(cursor);
-                osc.stop(cursor + dur + 0.5);
-                scheduledNodes.push(osc);
-
-                const over = audioCtx.createOscillator();
-                const og = audioCtx.createGain();
-                over.type = 'triangle';
-                over.frequency.setValueAtTime(f * 2, cursor);
-                og.gain.setValueAtTime(0.0001, cursor);
-                og.gain.linearRampToValueAtTime(0.08, cursor + 0.012);
-                og.gain.exponentialRampToValueAtTime(0.0001, cursor + dur * 0.8);
-                over.connect(og);
-                og.connect(master);
-                over.start(cursor);
-                over.stop(cursor + dur);
-                scheduledNodes.push(over);
-
-                if (idx % 3 === 0) {
-                    const bass = audioCtx.createOscillator();
-                    const bg = audioCtx.createGain();
-                    bass.type = 'triangle';
-                    bass.frequency.setValueAtTime(f * 0.25, cursor);
-                    bg.gain.setValueAtTime(0.0001, cursor);
-                    bg.gain.linearRampToValueAtTime(0.14, cursor + 0.08);
-                    bg.gain.exponentialRampToValueAtTime(0.0001, cursor + beatSec * 2.8);
-                    bass.connect(bg);
-                    bg.connect(master);
-                    bass.start(cursor);
-                    bass.stop(cursor + beatSec * 2.9);
-                    scheduledNodes.push(bass);
+                if (elapsedScore + dur > synthOffsetSec) {
+                    const f = NOTE_FREQ[note] || 440;
+                    const osc = audioCtx.createOscillator();
+                    const g = audioCtx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(f, cursor);
+                    g.gain.setValueAtTime(0.0001, cursor);
+                    g.gain.linearRampToValueAtTime(0.4, cursor + 0.018);
+                    g.gain.exponentialRampToValueAtTime(0.0001, cursor + dur + 0.35);
+                    osc.connect(g);
+                    g.connect(master);
+                    osc.start(cursor);
+                    osc.stop(cursor + dur + 0.4);
+                    synthNodes.push(osc);
+                    cursor += dur;
                 }
-
-                cursor += dur;
-                totalSec += dur;
+                elapsedScore += dur;
             });
 
-            currentStage = stage;
-            synthDuration = totalSec + 0.5;
-            synthStartTime = audioCtx.currentTime;
-            setPlayingUI(true);
+            synthStartTs = performance.now() - synthOffsetSec * 1000;
+            updatePlayButtonUI(true);
+            hideAutoplayHint();
+
+            const remainingMs = Math.max(200, (synthDurationSec - synthOffsetSec) * 1000 + 250);
+            synthProgressTimer = setInterval(() => {
+                const cur = Math.min(synthDurationSec, (performance.now() - synthStartTs) / 1000);
+                updateProgressUI(cur, synthDurationSec);
+            }, 150);
 
             synthEndTimer = setTimeout(() => {
-                onStageComplete(stage);
-            }, synthDuration * 1000);
+                stopSynthOnly();
+                onTrackEnded(stage);
+            }, remainingMs);
         }
 
-        function attachFirstGestureUnlock() {
-            if (gestureUnlockAttached) return;
-            gestureUnlockAttached = true;
-            const events = ['pointerdown', 'click', 'touchstart', 'keydown'];
-            const onUnlock = (e) => {
-                events.forEach(ev => document.removeEventListener(ev, onUnlock, true));
-                gestureUnlockAttached = false;
-                if (stoppedByUser || isPlaying) return;
-                if (e.target && e.target.closest && e.target.closest('#btnStop')) return;
-                playStage('christmas', false);
-            };
-            events.forEach(ev => document.addEventListener(ev, onUnlock, { capture: true, once: true }));
-        }
-
-        function playStage(stage, fromAutoLoad = false) {
-            clearSynthAndTimers();
-            christmasAudio.pause();
-            birthdayAudio.pause();
-            currentStage = stage;
-            const isXmas = stage === 'christmas';
-            const audioEl = isXmas ? christmasAudio : birthdayAudio;
-            audioEl.currentTime = 0;
-
-            const p = audioEl.play();
-            if (p !== undefined) {
-                p.then(() => {
-                    setPlayingUI(true);
-                }).catch((err) => {
-                    if (err && err.name === 'NotAllowedError' && fromAutoLoad) {
-                        setPlayingUI(false);
-                        attachFirstGestureUnlock();
-                    } else {
-                        // Missing MP3 / 404 / unsupported -> seamless built-in music box fallback
-                        playSynthStage(stage);
-                    }
-                });
+        function onTrackEnded(endedStage) {
+            if (userStopped) return;
+            if (endedStage === 'christmas') {
+                switchAndPlay('birthday', true, false);
             } else {
-                playSynthStage(stage);
+                // Birthday finished cleanly — return Play button & reset progress
+                updatePlayButtonUI(false);
+                usingSynthFallback = false;
+                const el = getActiveAudio();
+                if (el) el.currentTime = 0;
+                updateProgressUI(0, el && isFinite(el.duration) ? el.duration : 0);
             }
         }
 
-        // MP3 Event Wiring (seamless christmas.mp3 -> birthday.mp3 sequencing)
-        christmasAudio.addEventListener('ended', () => {
-            if (isPlaying && currentStage === 'christmas') onStageComplete('christmas');
-        });
-        birthdayAudio.addEventListener('ended', () => {
-            if (isPlaying && currentStage === 'birthday') onStageComplete('birthday');
+        function switchAndPlay(stage, resetTime = true, fromAutoLoad = false) {
+            userStopped = false;
+            stopSynthOnly();
+            usingSynthFallback = false;
+
+            const prevEl = stage === 'christmas' ? birthdayAudio : christmasAudio;
+            const nextEl = stage === 'christmas' ? christmasAudio : birthdayAudio;
+
+            if (prevEl) {
+                prevEl.pause();
+                prevEl.currentTime = 0;
+            }
+
+            currentStage = stage;
+            updateTrackPillsUI();
+
+            if (!nextEl) {
+                playSynthFallback(stage, 0);
+                return;
+            }
+
+            if (resetTime) {
+                try { nextEl.currentTime = 0; } catch (e) {}
+                updateProgressUI(0, isFinite(nextEl.duration) ? nextEl.duration : 0);
+            }
+
+            const playPromise = nextEl.play();
+            if (playPromise !== undefined) {
+                playPromise.then(() => {
+                    updatePlayButtonUI(true);
+                    hideAutoplayHint();
+                }).catch((err) => {
+                    if (err && err.name === 'NotAllowedError') {
+                        updatePlayButtonUI(false);
+                        if (fromAutoLoad) showAutoplayHint();
+                    } else {
+                        // Missing / failed MP3 -> seamless music box fallback
+                        playSynthFallback(stage, 0);
+                    }
+                });
+            } else {
+                playSynthFallback(stage, 0);
+            }
+        }
+
+        function togglePlayPause() {
+            hideAutoplayHint();
+            if (isPlaying) {
+                if (usingSynthFallback) {
+                    synthOffsetSec = Math.min(synthDurationSec, (performance.now() - synthStartTs) / 1000);
+                    stopSynthOnly();
+                    updatePlayButtonUI(false);
+                } else {
+                    const el = getActiveAudio();
+                    if (el) el.pause();
+                    updatePlayButtonUI(false);
+                }
+            } else {
+                userStopped = false;
+                if (usingSynthFallback) {
+                    playSynthFallback(currentStage, synthOffsetSec);
+                } else {
+                    const el = getActiveAudio();
+                    if (!el) {
+                        playSynthFallback(currentStage, 0);
+                        return;
+                    }
+                    el.play().then(() => {
+                        updatePlayButtonUI(true);
+                    }).catch(() => {
+                        playSynthFallback(currentStage, 0);
+                    });
+                }
+            }
+        }
+
+        function stopPlayback() {
+            userStopped = true;
+            hideAutoplayHint();
+            stopSynthOnly();
+            usingSynthFallback = false;
+            synthOffsetSec = 0;
+
+            if (christmasAudio) { christmasAudio.pause(); christmasAudio.currentTime = 0; }
+            if (birthdayAudio) { birthdayAudio.pause(); birthdayAudio.currentTime = 0; }
+
+            updatePlayButtonUI(false);
+            const active = getActiveAudio();
+            updateProgressUI(0, active && isFinite(active.duration) ? active.duration : 0);
+        }
+
+        // Wire audio element events (strictly single-song progress + auto-sequence)
+        [
+            { el: christmasAudio, stage: 'christmas' },
+            { el: birthdayAudio, stage: 'birthday' }
+        ].forEach(({ el, stage }) => {
+            if (!el) return;
+            el.addEventListener('timeupdate', () => {
+                if (usingSynthFallback || currentStage !== stage) return;
+                updateProgressUI(el.currentTime, isFinite(el.duration) ? el.duration : 0);
+            });
+            el.addEventListener('loadedmetadata', () => {
+                if (currentStage === stage && !usingSynthFallback) {
+                    updateProgressUI(el.currentTime, isFinite(el.duration) ? el.duration : 0);
+                }
+            });
+            el.addEventListener('ended', () => {
+                if (!usingSynthFallback && currentStage === stage) {
+                    onTrackEnded(stage);
+                }
+            });
         });
 
-        // Buttons
-        btnPlay.addEventListener('click', (e) => {
-            e.stopPropagation();
-            stoppedByUser = false;
-            playStage('christmas', false);
-        });
-        btnStop.addEventListener('click', (e) => {
-            e.stopPropagation();
-            stopAll(true);
-        });
+        // Wire Song Switcher & Transport Buttons
+        if (trackChristmasBtn) {
+            trackChristmasBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                switchAndPlay('christmas', true, false);
+            });
+        }
+        if (trackBirthdayBtn) {
+            trackBirthdayBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                switchAndPlay('birthday', true, false);
+            });
+        }
+        if (playBtn) {
+            playBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                togglePlayPause();
+            });
+        }
+        if (stopBtn) {
+            stopBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                stopPlayback();
+            });
+        }
+
+        // Wire Seek Bar (tappable / draggable)
+        if (seekBar) {
+            const applySeek = () => {
+                const pct = parseFloat(seekBar.value) || 0;
+                seekBar.style.background = `linear-gradient(to right, var(--progress-accent) ${pct}%, var(--progress-track) ${pct}%)`;
+                if (usingSynthFallback) {
+                    const targetSec = (pct / 100) * synthDurationSec;
+                    synthOffsetSec = targetSec;
+                    if (timeCurrent) timeCurrent.textContent = formatTime(targetSec);
+                    if (isPlaying) playSynthFallback(currentStage, targetSec);
+                } else {
+                    const el = getActiveAudio();
+                    if (el && isFinite(el.duration) && el.duration > 0) {
+                        const targetSec = (pct / 100) * el.duration;
+                        el.currentTime = targetSec;
+                        if (timeCurrent) timeCurrent.textContent = formatTime(targetSec);
+                    }
+                }
+            };
+            seekBar.addEventListener('pointerdown', () => { isSeeking = true; });
+            seekBar.addEventListener('input', applySeek);
+            seekBar.addEventListener('change', () => {
+                applySeek();
+                isSeeking = false;
+            });
+            window.addEventListener('pointerup', () => { isSeeking = false; });
+        }
 
         // ------------------------------------------------------------------
-        // 7. Personal Note Modal (ONLY opens on Note button or gift tag click)
+        // 7. Personal Note Modal (Opened by Note button OR "For Coli" gift tag)
         // ------------------------------------------------------------------
         const noteModal = document.getElementById('noteModal');
-        const btnNote = document.getElementById('btnNote');
+        const noteBtn = document.getElementById('noteBtn');
         const closeNoteBtn = document.getElementById('closeNoteBtn');
-        const giftTagBtn = document.getElementById('giftTagBtn');
 
         function openNote() {
             if (noteModal) noteModal.classList.add('open');
@@ -1695,22 +2061,10 @@
         function closeNote() {
             if (noteModal) noteModal.classList.remove('open');
         }
-        if (btnNote) {
-            btnNote.addEventListener('click', (e) => {
+        if (noteBtn) {
+            noteBtn.addEventListener('click', (e) => {
                 e.stopPropagation();
                 openNote();
-            });
-        }
-        if (giftTagBtn) {
-            giftTagBtn.addEventListener('click', (e) => {
-                e.stopPropagation();
-                openNote();
-            });
-            giftTagBtn.addEventListener('keydown', (e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    openNote();
-                }
             });
         }
         if (closeNoteBtn) {
@@ -1726,18 +2080,41 @@
         });
 
         // ------------------------------------------------------------------
-        // 8. Boot Snowfall + Attempt Auto-Start Christmas Song
+        // 8. Safe Boot (handles loading / interactive / complete readyState)
         // ------------------------------------------------------------------
+        function bindGiftTag() {
+            const giftTagBtn = document.getElementById('giftTagBtn');
+            if (!giftTagBtn) return;
+            giftTagBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                openNote();
+            });
+            giftTagBtn.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    openNote();
+                }
+            });
+        }
+
         function bootScene() {
+            initSceneSVG();
+            bindGiftTag();
+            scheduleBlink('panda-mini', 2400, 4800);
+            scheduleBlink('panda-left', 3100, 5600);
+            scheduleBlink('panda-right', 2800, 5200);
             resizeSnow();
             animateSnow();
-            playStage('christmas', true);
+            switchAndPlay('christmas', true, true);
         }
+
         window.addEventListener('resize', resizeSnow);
-        if (document.readyState === 'complete') {
-            bootScene();
+        window.addEventListener('orientationchange', () => setTimeout(resizeSnow, 120));
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', bootScene, { once: true });
         } else {
-            window.addEventListener('load', bootScene, { once: true });
+            bootScene();
         }
     })();
     </script>
